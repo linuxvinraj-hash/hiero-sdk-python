@@ -8,7 +8,7 @@ GitHub Actions can be referenced in three ways:
 uses: owner/action@v1      # floating tag
 uses: owner/action@v4      # major version tag
 uses: owner/action@<sha>   # pinned commit hash (recommended)
-```
+``` 
 
 Pinning to a commit hash is the most secure and reliable option because:
 
@@ -75,14 +75,6 @@ This helps future maintainers understand what SHA is being used.
 - Document your changes in PRs
 
 ---
-
-## Summary
-
-| Reference Type      | Moves? | Secure? | Recommended? |
-|--------------------|--------|---------|--------------|
-| `latest`           | Yes    | ❌ No   | ❌           |
-| `v1`, `v4`         | Sometimes | ⚠️ Medium | ⚠️ |
-| `<commit-sha>`     | No     | ✅ Yes | ✅ ✔️ |
 
 Pinning ensures:
 ✔ predictable builds  
